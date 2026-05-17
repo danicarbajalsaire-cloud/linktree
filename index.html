@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Links</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    overflow-x:hidden;
+    position:relative;
+
+    background: linear-gradient(270deg, #020111, #0b1a3a, #132f5c, #081a2e);
+    background-size: 600% 600%;
+    animation: sky 16s ease infinite;
+}
+
+/* cielo */
+@keyframes sky{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* nuvole */
+.cloud{
+    position:absolute;
+    opacity:0.35;
+    z-index:1;
+    pointer-events:none;
+    animation: moveClouds 60s linear infinite;
+}
+
+.cloud1{
+    top:10%;
+    left:-50%;
+    width:360px;
+}
+
+.cloud2{
+    top:40%;
+    left:-70%;
+    width:420px;
+    opacity:0.25;
+    animation-delay:-20s;
+}
+
+.cloud3{
+    top:70%;
+    left:-90%;
+    width:380px;
+    opacity:0.3;
+    animation-delay:-40s;
+}
+
+@keyframes moveClouds{
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(250vw);
+    }
+}
+
+/* contenitore */
+.container{
+    text-align:center;
+    width:90%;
+    max-width:450px;
+    position:relative;
+    z-index:10;
+
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+
+    padding:35px 25px;
+    border-radius:24px;
+
+    border:1px solid rgba(255,255,255,0.12);
+
+    box-shadow:
+        0 0 30px rgba(0,247,255,0.15),
+        inset 0 0 20px rgba(255,255,255,0.03);
+
+    margin:40px 0;
+}
+
+/* foto profilo */
+.profile{
+    width:120px;
+    height:120px;
+    object-fit:cover;
+    border-radius:50%;
+    margin-bottom:15px;
+    border:3px solid #00f7ff;
+    box-shadow:0 0 25px #00f7ff;
+
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{ transform: translateY(0px); }
+    50%{ transform: translateY(-10px); }
+    100%{ transform: translateY(0px); }
+}
+
+h1{
+    margin:10px 0;
+}
+
+p{
+    opacity:0.8;
+    margin-bottom:25px;
+}
+
+/* link */
+.link{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+
+    padding:14px;
+    margin:12px 0;
+
+    text-decoration:none;
+    color:white;
+
+    border:2px solid #00f7ff;
+    border-radius:12px;
+
+    transition:0.3s;
+}
+
+.link:hover{
+    background:#00f7ff;
+    color:black;
+
+    transform:translateY(-4px) scale(1.03);
+
+    box-shadow:
+        0 10px 30px rgba(0,247,255,0.45),
+        0 0 20px rgba(0,247,255,0.6);
+}
+
+/* tabella */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin:25px 0;
+
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(8px);
+
+    border-radius:12px;
+    overflow:hidden;
+}
+
+th, td{
+    border:1px solid rgba(255,255,255,0.2);
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background:#00f7ff;
+    color:black;
+}
+
+td{
+    color:white;
+}
+
+/* form */
+form{
+    margin-top:30px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+
+    border:none;
+    border-radius:10px;
+
+    background:rgba(255,255,255,0.12);
+    color:white;
+
+    outline:none;
+    box-sizing:border-box;
+}
+
+textarea{
+    resize:none;
+    height:120px;
+}
+
+input::placeholder,
+textarea::placeholder{
+    color:rgba(255,255,255,0.7);
+}
+
+/* bottone */
+button{
+    width:100%;
+    padding:14px;
+
+    border:none;
+    border-radius:12px;
+
+    background:#00f7ff;
+    color:black;
+
+    font-size:16px;
+    font-weight:bold;
+
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+
+    box-shadow:
+        0 0 20px rgba(0,247,255,0.6);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- nuvole -->
+<img class="cloud cloud1" src="https://pngimg.com/uploads/cloud/cloud_PNG4.png" alt="">
+<img class="cloud cloud2" src="https://pngimg.com/uploads/cloud/cloud_PNG7.png" alt="">
+<img class="cloud cloud3" src="https://pngimg.com/uploads/cloud/cloud_PNG13.png" alt="">
+
+<div class="container">
+
+<img src="https://i.postimg.cc/TYLNwGsc/jamshaid-mughal-rjbNlX7l2vU-unsplash.jpg" class="profile" alt="Foto profilo">
+
+<h1>Danilo Carbajal</h1>
+<p>Student | Pianist | Nature Lover</p>
+
+<!-- links -->
+<a class="link" href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+  <i class="fab fa-instagram"></i> Instagram
+</a>
+
+<a class="link" href="https://youtube.com" target="_blank" rel="noopener noreferrer">
+  <i class="fab fa-youtube"></i> YouTube
+</a>
+
+<a class="link" href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+  <i class="fab fa-linkedin"></i> LinkedIn
+</a>
+
+<a class="link" href="https://github.com" target="_blank" rel="noopener noreferrer">
+  <i class="fab fa-github"></i> GitHub
+</a>
+
+<!-- tabella -->
+<table>
+
+    <thead>
+        <tr>
+            <th>Piattaforma</th>
+            <th>Contenuti</th>
+            <th>Frequenza</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Instagram</td>
+            <td>Foto natura</td>
+            <td>Ogni giorno</td>
+        </tr>
+
+        <tr>
+            <td>YouTube</td>
+            <td>Video piano</td>
+            <td>Settimanale</td>
+        </tr>
+
+        <tr>
+            <td>GitHub</td>
+            <td>Progetti coding</td>
+            <td>Mensile</td>
+        </tr>
+    </tbody>
+
+</table>
+
+<!-- form -->
+<form id="nomeForm">
+
+    <input
+        type="text"
+        placeholder="Il tuo nome"
+        required
+    >
+
+    <input
+        type="email"
+        id="campoEmail"
+        placeholder="La tua email"
+        required
+    >
+
+    <textarea
+        placeholder="Scrivi un messaggio..."
+        required
+    ></textarea>
+
+    <button type="submit">
+        Invia Messaggio
+    </button>
+
+</form>
+<!-- link relativo -->
+<a href="credits.html" class="link">
+    Vai ai Credits
+    </a>
+
+</div>
+
+<!-- javascript -->
+<script>
+
+document.getElementById('nomeForm').addEventListener('submit', function(e) {
+
+    const email = document.getElementById('campoEmail').value;
+
+    if (!email.includes('@')) {
+
+        e.preventDefault();
+
+        alert("Inserisci un indirizzo email valido!");
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
